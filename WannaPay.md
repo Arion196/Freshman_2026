@@ -94,7 +94,7 @@ int main(void) {
 ```
 - Challange này cung cấp cho em file binary + file code C.
 - Em check bảo mật của file binary thì có kết quả sau:
-![Prob](2.png)
+<img width="1131" height="303" alt="2" src="https://github.com/user-attachments/assets/14758abf-118e-42e3-9814-fab3f14182b4" />
 
 - Sau khi phân tích source code thì em hiểu qua flow của chương trình là in ra menu với 4 options là:
   + Write note
@@ -107,7 +107,7 @@ UNION -> slot
   + Tức là note[8] và handler đều lưu trữ chung 1 vùng nhớ
 - Để kiểm chứng kiến thức trên thì em sẽ đặt Breakpoint ngay phía sau hàm read() trước khi chọn Option 1 và nhập 8 bytes 'abcdefgh'
 - Và em có kết quả sau:
-![Prob](1.png)
+<img width="1273" height="335" alt="1" src="https://github.com/user-attachments/assets/67bd0e6d-2e1d-4439-850f-ea4ee7b7de55" />
     + Toàn bộ vùng nhớ của slot đã bị note[8] chiếm và handler đã bị ghi đè
     + Vậy kiến thức trên đúng
 
@@ -144,8 +144,9 @@ sla(b'> ', b'2')
 p.interactive()
 ```
 - Trước tiên em chạy LOCAL để check thì được kết quả sau:
-![Prob](3.png)
+<img width="1575" height="542" alt="3" src="https://github.com/user-attachments/assets/37618db0-af39-4a77-8956-ba631fb7e48f" />
     + Vì 1 lí do nào đó mà flag.txt LOCAL em lại không mở được. Nhưng em biết được rằng hàm win() đã được thực thi.
 - Sau đó em chạy REMOTE thì được flag chính thức:
-![prob](4.png)
+<img width="1077" height="441" alt="4" src="https://github.com/user-attachments/assets/e7047ee8-5778-4903-a56a-ceb3c18fc6a3" />
+
 -> Flag: W1{un10n_sl0t_c0nfus10n_pwn3d_th3_w4ll3t}
